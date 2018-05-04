@@ -1,0 +1,1 @@
+Página da aula do GitHub e RStudio para o Minicurso de Bioinformática no R
