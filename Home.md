@@ -8,5 +8,7 @@ http://200.145.102.86:8787
 Dúvidas, contate-nos!
 rcs.biotec@gmail.com
 
-O curso e seu conteúdo é inspirado em SINHA, Paurush Praveen. **Bioinformatics with R Cookbook**. Packt Publishing Ltd, 2014., e a ele damos os créditos dos roteiros e sugestões de código.
+O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os devidos créditos de roteiros de análise e código:
 
+1. SINHA, Paurush Praveen. Bioinformatics with R Cookbook. Packt Publishing Ltd, 2014.
+2. BORCARD, Daniel; GILLET, François; LEGENDRE, Pierre. Numerical ecology with R. Springer, New York, NY, 2018.
