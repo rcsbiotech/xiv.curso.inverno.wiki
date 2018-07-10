@@ -13,10 +13,31 @@ O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os dev
 2. BORCARD, Daniel; GILLET, François; LEGENDRE, Pierre. **Numerical ecology with R.** Springer, New York, NY, 2018.
 3. BUFFALO, Vince. **Bioinformatics data skills: Reproducible and robust research with open source tools.** " O'Reilly Media, Inc.", 2015.
 
-A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/):
+A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/)
+
+## Recomendações: Ciências da Vida
 
 [Introdução à Biologia: Os Segredos da Vida (MIT)](https://www.edx.org/courses/MITx/7.00x/2013_Spring/about)
 
 [Introdução à Fisiologia Humana (Coursera)](https://www.coursera.org/course/humanphysio)
 
 [Genética e a Condição Humana: do comportamento até a sua aplicação biotecnológica (Coursera)](https://www.coursera.org/course/genes)
+
+[Controle epigenético da expressão gênica](https://www.coursera.org/course/epigenetics)
+
+[Introdução à Biologia de Sistemas](https://www.coursera.org/course/sysbio)
+
+[Ciência Genômica Experimental (Coursera)](https://www.coursera.org/course/genomescience)
+
+[Introdução à Genética e Evolução (Coursera)](https://www.coursera.org/course/geneticsevolution)
+
+[Métodos de Modelagem Dinâmica na Biologia de Sistemas (Coursera)](https://www.coursera.org/course/dynamicalmodeling)
+
+[Evolução Molecular Computacional (Coursera)](https://www.coursera.org/course/molevol)
+
+## Recomendações: Ciências da Computação
+
+## Recomendações: Estatística
+
+## Recomendações: Práticas de Bioinformática
+
