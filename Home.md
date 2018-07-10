@@ -48,5 +48,11 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Estatística
 
+[Análise de Dados (Coursera)](https://www.coursera.org/course/dataanalysis)
+
 ## Recomendações: Habilidades próprias de bioinformática
+
+[Unix e Perl para Biólogos e Cientistas da Vida (UC Davis)](http://korflab.ucdavis.edu/Unix_and_Perl/index.html)
+
+[ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/)
 
