@@ -5,7 +5,12 @@ Nesta página, estarão acessíveis em formato compreensivo as aulas relativas a
 A barra ao lado fornecerá as instruções do curso. Se você conseguiu realizar e compreender as partes, sugiro que tente rodar quantos códigos puder!
 
 Dúvidas, contate-nos!
-rcs.biotec@gmail.com
+
+- Rafael Correia da Silva: rcs.biotec@gmail.com
+- Maria Fernanda Zaneli Campanari: nandacampanari@gmail.com
+- Luis Teheran Sierra: lteheran@gmail.com
+- Michelli Funnicelli: michelligf@gmail.com
+- Prof. Dr. Daniel Pinheiro: dgpinheiro@gmail.com
 
 O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os devidos créditos de roteiros de análise e código, além de sugestões e inspirações.
 
