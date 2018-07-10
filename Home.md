@@ -22,6 +22,8 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Ciências da Vida
 
+[Ciências Genômicas - Fundamentos e Aplicações (Livro gratuito, em português)](http://moreiralab.net/Livro/)
+
 [Introdução à Biologia: Os Segredos da Vida (MIT)](https://www.edx.org/courses/MITx/7.00x/2013_Spring/about)
 
 [Introdução à Fisiologia Humana (Coursera)](https://www.coursera.org/course/humanphysio)
