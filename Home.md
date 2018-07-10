@@ -43,5 +43,5 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Estatística
 
-## Recomendações: Práticas de Bioinformática
+## Recomendações: Habilidades próprias de bioinformática
 
