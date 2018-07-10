@@ -37,6 +37,10 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Ciências da Computação
 
+[Introdução à Ciência da Computação (Coursera)](https://www.coursera.org/course/cs101)
+
+[Algoritmos I (Coursera)](https://www.coursera.org/course/algs4partI)
+
 ## Recomendações: Estatística
 
 ## Recomendações: Práticas de Bioinformática
