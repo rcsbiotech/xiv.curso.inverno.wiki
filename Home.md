@@ -2,7 +2,7 @@ Bem vindo à _Wiki_ do Mini-curso de **Bioinformática com R**!
 
 Nesta página, estarão acessíveis em formato compreensivo as aulas relativas ao minicurso, como os códigos utilizados e todas as bugigangas necessárias para rodar com sucesso as aulas do curso.
 
-A barra ao lado fornecerá as instruções do curso. Se você conseguiu realizar e compreender as partes, sugiro que tente rodar quantos códigos puder!
+A barra ao lado fornecerá as instruções do curso. Se você conseguiu realizar e compreender as partes, é ideal que você siga adiante. Esse curso como disponibilizado no GitHub foi criado tendo em mente principalmente aqueles curiosos quanto ao funcionamento das coisas, com espírito autodidata e assim, está recheado de recursos e informações adicionais que poderão ser buscadas externamente ao curso.
 
 Dúvidas, contate-nos!
 
