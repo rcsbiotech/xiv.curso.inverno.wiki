@@ -18,7 +18,7 @@ O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os dev
 2. BORCARD, Daniel; GILLET, François; LEGENDRE, Pierre. **Numerical ecology with R.** Springer, New York, NY, 2018.
 3. BUFFALO, Vince. **Bioinformatics data skills: Reproducible and robust research with open source tools.** " O'Reilly Media, Inc.", 2015.
 
-A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/)
+A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/), um canal em que vários aspirantes e entusiastas da área costumam interagir.
 
 ## Recomendações: Ciências da Vida
 
@@ -57,4 +57,8 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 [Unix e Perl para Biólogos e Cientistas da Vida (UC Davis)](http://korflab.ucdavis.edu/Unix_and_Perl/index.html)
 
 [ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/)
+
+## Recomendações: Portais de Bioinformática
+
+[BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, e discutir sobre novas tendências.
 
