@@ -16,4 +16,7 @@ O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os dev
 A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/):
 
 [Introdução à Biologia: Os Segredos da Vida (MIT)](https://www.edx.org/courses/MITx/7.00x/2013_Spring/about)
-[Introdução à Fisiologia Humana](https://www.coursera.org/course/humanphysio)
+
+[Introdução à Fisiologia Humana (Coursera)](https://www.coursera.org/course/humanphysio)
+
+[Genética e a Condição Humana: do comportamento até a sua aplicação biotecnológica (Coursera)](https://www.coursera.org/course/genes)
