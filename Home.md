@@ -55,6 +55,16 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [Algoritmos I (Coursera)](https://www.coursera.org/course/algs4partI)
 
+[Algoritmos II (Coursera)](https://www.coursera.org/course/algs4partII)
+
+[Introdução à Ciência da Computação (Coursera)](https://www.coursera.org/course/cs101)
+
+[Fundamentos de Programação (Coursera)](https://www.coursera.org/course/programming1)
+
+[Introdução à Programação Interativa em Python (Coursera)](https://www.coursera.org/course/interactivepython)
+
+[Carpintaria do Software](https://software-carpentry.org/): Site com diversos cursos teóricos e práticos nos mais diversos tópicos de programação, gratuitos;
+
 ## Recomendações: Estatística
 
 [Análise de Dados (Coursera)](https://www.coursera.org/course/dataanalysis)
@@ -62,6 +72,8 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 ## Recomendações: Habilidades próprias de bioinformática
 
 [Unix e Perl para Biólogos e Cientistas da Vida (UC Davis)](http://korflab.ucdavis.edu/Unix_and_Perl/index.html)
+
+[Biologia e Programação: Bioinformática para Iniciantes (Coursera)](https://www.coursera.org/course/bioinformatics)
 
 [ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/)
 
