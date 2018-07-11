@@ -63,3 +63,5 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, e discutir sobre novas tendências.
 
+## Outros recursos úteis, blogs e ferramentas para sobreviver na Bioinformática
+
