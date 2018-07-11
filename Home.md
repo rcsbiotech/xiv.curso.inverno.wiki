@@ -83,3 +83,5 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Outros recursos úteis, blogs e ferramentas para sobreviver na Bioinformática
 
+[TypingClub](https://www.typingclub.com/): um site com um jogo interativo para aprender **_Touch Typing_**, a tecla de digitar sem olhar o teclado, com alta velocidade. Eu já perdi a conta de quantas vezes testemunhei aspirantes de Bioinformática sofrerem por não conseguir digitar em alta velocidade. Nem que não seja para Bioinfo, digitar rapidamente é uma habilidade valiosa para estudo, vida profissional, enfim.
+
