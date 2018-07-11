@@ -11,13 +11,13 @@ estudos.
 * CURSO: [Introdução ao ambiente R e RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/02.-Introdu%C3%A7%C3%A3o-ao-ambiente-R-e-ao-RStudio): exibindo como é a utilização básica do RStudio para fazer as análises expostas por nós;
 * CURSO: [Operações básicas e estruturas de dados](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/03.-Opera%C3%A7%C3%B5es-b%C3%A1sicas-e-estruturas-de-dados-no-R): algumas explicações básicas de como utilizar o R, incluindo operações matemáticas básicas e manipulação das estruturas de dados;
 
-Dúvidas, contate-nos!
+Dúvidas, contate-nos! Não somos perfeitos, mas sempre temos uma ideia a oferecer.
 
 - Rafael Correia da Silva: rcs.biotec@gmail.com
 - Maria Fernanda Zaneli Campanari: nandacampanari@gmail.com
 - Luis Teheran Sierra: lteheran@gmail.com
 - Michelli Funnicelli: michelligf@gmail.com
-- Prof. Dr. Daniel Pinheiro: dgpinheiro@gmail.com
+- Prof. Dr. Daniel Guariz Pinheiro: dgpinheiro@gmail.com
 
 O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os devidos créditos de roteiros de análise e código, além de sugestões e inspirações.
 
