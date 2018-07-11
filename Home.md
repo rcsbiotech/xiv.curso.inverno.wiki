@@ -85,9 +85,11 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/)
 
-## Recomendações: Portais de Bioinformática
+## Recomendações: Portais de Bioinformática e Blogs de Bioinformatas
 
 [BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, e discutir sobre novas tendências.
+
+[Casey Bergman (blog)](https://caseybergman.wordpress.com/): Blog do professor Casey Bergman, da _University of Georgia_, um grande participante dos diversos fóruns de Bioinformática, e que com frequência pública com conselhos e reflexões muito interessantes, como [As N melhores razões para cursar pós-graduação em Bioinformática](https://caseybergman.wordpress.com/2012/07/31/top-n-reasons-to-do-a-ph-d-or-post-doc-in-bioinformaticscomputational-biology/)
 
 ## Outros recursos úteis, como blogs, ferramentas de concentração e mentores para colaborar na sua trajetória na Bioinformática.
 
