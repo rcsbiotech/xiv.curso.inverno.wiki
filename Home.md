@@ -95,3 +95,5 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [TypingClub](https://www.typingclub.com/): um site com um jogo interativo para aprender **_Touch Typing_**, a tecla de digitar sem olhar o teclado, com alta velocidade. Eu já perdi a conta de quantas vi pessoas com muita vontade de aprender computação e bioinformática sofrerem por não conseguir digitar em alta velocidade e sem olhar. Nem que não seja para Bioinfo, digitar rapidamente é uma habilidade valiosa para estudo, vida profissional, enfim.
 
+[Fiat Lux (f.lux) - redutor de luz azul](https://justgetflux.com/): Também disponível para celular, esta é a página de um programa que reduz a luz azul do seu monitor conforme anoitece, e o sol se põe. [Dezenas de estudos](https://justgetflux.com/research.html) atestam que a exposição excessiva a essa luz, especialmente próximo do horário de dormir, causa alterações no ritmo circadiano e de concentração, muito comum em pessoas que trabalham o tempo todo com seus computadores. Recomendo para sessões prolongadas de estudo e análises.
+
