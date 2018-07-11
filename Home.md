@@ -25,6 +25,7 @@ O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os dev
 2. BORCARD, Daniel; GILLET, François; LEGENDRE, Pierre. **Numerical ecology with R.** Springer, New York, NY, 2018.
 3. BUFFALO, Vince. **Bioinformatics data skills: Reproducible and robust research with open source tools.** " O'Reilly Media, Inc.", 2015.
 4. PEVSNER, Jonathan. **Bioinformatics and functional genomics.** John Wiley & Sons, 2015.
+5. [Curso NGS no Bioconductor, de Thomas Carroll e colaboradores](http://bioinformatics-core-shared-training.github.io/ngs-in-bioc/)
 
 A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas em parte da minha vivência, e em parte do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/), um canal em que vários aspirantes e entusiastas da área interagem sobre análises, dificuldades técnicas e aconselhamento de carreira.
 
