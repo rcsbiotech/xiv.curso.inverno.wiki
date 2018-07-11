@@ -26,7 +26,13 @@ O curso e seu conteúdo é inspirado nos seguintes livros, e a eles damos os dev
 3. BUFFALO, Vince. **Bioinformatics data skills: Reproducible and robust research with open source tools.** " O'Reilly Media, Inc.", 2015.
 4. PEVSNER, Jonathan. **Bioinformatics and functional genomics.** John Wiley & Sons, 2015.
 
-A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/), um canal em que vários aspirantes e entusiastas da área costumam interagir.
+A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tanto na parte biológica quanto da parte de informática e exatas para a compreensão da área. Essas sugestões foram retiradas em parte da minha vivência, e em parte do [Reddit de bioinformática](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/), um canal em que vários aspirantes e entusiastas da área interagem sobre análises, dificuldades técnicas e aconselhamento de carreira.
+
+## Materiais para o estudo de R
+
+[Vídeo-aulas de R e RStudio da FGV](https://www.youtube.com/watch?v=8HQHf5XCS7g&list=PLuQWWXrHQLiejECp_ldRPEjuVnJrG7fVS): As principais bases de R são aplicáveis em todas as áreas que trabalham com dados, e este curso na FGV poderá te mostrar os básicos, tanto para aprendizado como para revisão.
+
+[Livro: Programação em R para Bioinformática](https://www.crcpress.com/R-Programming-for-Bioinformatics/Gentleman/p/book/9781420063677): Escrito por um dos criadores do R, _Robert Gentleman_, fornece os alicerces para construção do conhecimento completo da linguagem R, com ênfase na sua utilização para soluções de Bioinformática.
 
 ## Recomendações: Ciências da Vida
 
