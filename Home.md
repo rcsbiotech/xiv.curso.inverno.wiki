@@ -4,6 +4,12 @@ Nesta página, estarão acessíveis em formato compreensivo as aulas relativas a
 
 A barra ao lado fornecerá as instruções do curso. Se você conseguiu realizar e compreender as partes, é ideal que você siga adiante. Esse curso como disponibilizado no GitHub foi criado tendo em mente principalmente aqueles curiosos quanto ao funcionamento das coisas, com espírito autodidata e assim, está recheado de recursos e informações adicionais que poderão ser buscadas externamente ao curso.
 
+Assim, os conteúdos disponíveis se dividem entre os que serão dados no curso, conteúdos EXTRA, que podem ser rodados por você caso tenha terminado as atividades do curso, e outros materiais de suporte para melhor compreensão e futuros 
+estudos.
+
+* CURSO: [Instação do R e RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/01.-Instala%C3%A7%C3%A3o-do-R-e-RStudio); guia para instalar os programas necessários para rodar o curso;
+* CURSO: [Introdução ao ambiente R e RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/02.-Introdu%C3%A7%C3%A3o-ao-ambiente-R-e-ao-RStudio); exibindo como é a utilização básica do RStudio para fazer as análises expostas por nós;
+
 Dúvidas, contate-nos!
 
 - Rafael Correia da Silva: rcs.biotec@gmail.com
