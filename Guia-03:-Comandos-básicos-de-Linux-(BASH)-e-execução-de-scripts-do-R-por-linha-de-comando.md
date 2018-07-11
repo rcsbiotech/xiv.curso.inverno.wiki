@@ -1,1 +1,0 @@
-# WIP: Linux básico e execução de scripts do R por linha de comando
