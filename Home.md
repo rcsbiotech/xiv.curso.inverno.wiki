@@ -89,7 +89,7 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, e discutir sobre novas tendências.
 
-## Outros recursos úteis, blogs e ferramentas para sobreviver na Bioinformática
+## Outros recursos úteis, como blogs, ferramentas de concentração e mentores para colaborar na sua trajetória na Bioinformática.
 
 [TypingClub](https://www.typingclub.com/): um site com um jogo interativo para aprender **_Touch Typing_**, a tecla de digitar sem olhar o teclado, com alta velocidade. Eu já perdi a conta de quantas vi pessoas com muita vontade de aprender computação e bioinformática sofrerem por não conseguir digitar em alta velocidade e sem olhar. Nem que não seja para Bioinfo, digitar rapidamente é uma habilidade valiosa para estudo, vida profissional, enfim.
 
