@@ -82,7 +82,7 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Estatística
 
-[Análise de Dados (Coursera)](https://www.coursera.org/course/dataanalysis)
+[Ferramentas da Ciência de Dados (Coursera)](https://www.coursera.org/learn/data-scientists-tools): O curso introduz às muitas ferramentas usadas em ciências dos dados, também no contexto da Bioinformática, gratuito, com legendas em português.
 
 ## Recomendações: Habilidades próprias de bioinformática
 
