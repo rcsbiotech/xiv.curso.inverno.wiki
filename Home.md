@@ -14,7 +14,7 @@ estudos.
 * CURSO: [Operações básicas e estruturas de dados](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/03.-Opera%C3%A7%C3%B5es-b%C3%A1sicas-e-estruturas-de-dados-no-R): algumas explicações básicas de como utilizar o R, incluindo operações matemáticas básicas e manipulação das estruturas de dados;
 * CURSO: [Visualizando comunidades microbianas com o R](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/05.-Visualiza%C3%A7%C3%A3o-e-manipula%C3%A7%C3%A3o-de-dados-de-diversidade-taxon%C3%B4mica-com-R), veremos como o pacote MetadecodeR pode gerar análises e observações interessantes saída de programas como QIIME2 e MOTHUR;
 * CURSO: [O pacote gráfico ggplot2: estruturação básica](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/06.1.-Estrutura%C3%A7%C3%A3o-de-figuras-com-ggplot2), ambientando como foi desenhado o ggplot2 na ideia de figura em camadas, utilizando dicionário controlado, e demonstração dessas capacidades;
-* CURSO: [Figuras avançadas com ggplot2](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/06.2.-Gerando-diferentes-tipos-de-figuras-com-ggplot2)
+* CURSO: [Figuras avançadas com ggplot2](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/06.2.-Gerando-diferentes-tipos-de-figuras-com-ggplot2): como são feitos os mais diversos tipos de figuras com ggplot2, inclusive com demonstração de gráficos de barras, histogramas e gráficos sobre gráficos;
 * CURSO: [Atividades práticas de todos os guias acima](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/07.-Atividades), uma forma de testar e treinar os conhecimentos aprendidos, e usar como futura referência para desenvolver ainda mais sua habilidade com a linguagem R e o ambiente RStudio.
 
 Dúvidas, sugestões de análise, contate-nos!
