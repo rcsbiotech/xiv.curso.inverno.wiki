@@ -1,1 +1,0 @@
-# Extra 02 - Análise de dados de GWAS, _Genome-wide association studies_
