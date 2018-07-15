@@ -7,8 +7,8 @@ A barra ao lado fornecerá as instruções do curso. Se você conseguiu realizar
 Assim, os conteúdos disponíveis se dividem entre os que serão dados no curso, conteúdos EXTRA, que podem ser rodados por você caso tenha terminado as atividades do curso, e outros materiais de suporte para melhor compreensão e futuros 
 estudos.
 
-* CURSO: [Instalação do ambiente R e da plataforma de desenvolvimento integrada RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/01.-Instala%C3%A7%C3%A3o-do-R-e-RStudio); guia para instalar os programas necessários para rodar o curso e usar o R da forma mais confortável;
-* CURSO: [Introdução ao ambiente R e RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/02.-Introdu%C3%A7%C3%A3o-ao-ambiente-R-e-ao-RStudio): exibindo como é a utilização básica do RStudio para fazer as análises expostas por nós;
+* [Instalação do ambiente R e da plataforma de desenvolvimento integrada RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/01.-Instala%C3%A7%C3%A3o-do-R-e-RStudio); guia para instalar os programas necessários para rodar o curso e usar o R da forma mais confortável;
+* [Introdução ao ambiente R e RStudio](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/02.-Introdu%C3%A7%C3%A3o-ao-ambiente-R-e-ao-RStudio): exibindo como é a utilização básica do RStudio para fazer as análises expostas por nós;
 * [Operações básicas e estruturas de dados](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/03.-Opera%C3%A7%C3%B5es-b%C3%A1sicas-e-estruturas-de-dados-no-R): algumas explicações básicas de como utilizar o R, incluindo operações matemáticas básicas e manipulação das estruturas de dados;
 * [Visualizando comunidades microbianas com o R](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/05.-Visualiza%C3%A7%C3%A3o-e-manipula%C3%A7%C3%A3o-de-dados-de-diversidade-taxon%C3%B4mica-com-R), veremos como o pacote MetadecodeR pode gerar análises e observações interessantes saída de programas como QIIME2 e MOTHUR;
 * [Análise de expressão diferencial com edgeR](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/04.-An%C3%A1lise-de-express%C3%A3o-diferencial-com-edgeR)
