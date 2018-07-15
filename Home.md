@@ -15,7 +15,7 @@ estudos.
 * [O pacote gráfico ggplot2: estruturação básica](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/06.1.-Estrutura%C3%A7%C3%A3o-de-figuras-com-ggplot2), ambientando como foi desenhado o ggplot2 na ideia de figura em camadas, utilizando dicionário controlado, e demonstração dessas capacidades;
 * [Figuras avançadas com ggplot2](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/06.2.-Gerando-diferentes-tipos-de-figuras-com-ggplot2): como são feitos os mais diversos tipos de figuras com ggplot2, inclusive com demonstração de gráficos de barras, histogramas e gráficos sobre gráficos;
 * [Atividades práticas](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/07.-Atividades), uma forma de testar e treinar os conhecimentos aprendidos, e usar como futura referência para desenvolver ainda mais sua habilidade com a linguagem R e o ambiente RStudio.
-* [Aprendizado de máquina no R: kMeans](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/08.-T%C3%B3pico-extra:-Aprendizado-de-m%C3%A1quina-no-R-(kMeans)): Existem múltiplas ferramentas de aprendizado de máquina no R, e um destes métodos é o kMeans. Nesta página, vamos aprender sobre ele.
+* [Aprendizado de máquina no R - kMeans](https://github.com/rcsbiotech/xiv.curso.inverno/wiki/08.-T%C3%B3pico-extra:-Aprendizado-de-m%C3%A1quina-no-R-(kMeans)): Dentre as múltiplas ferramentas de aprendizado de máquina no R, uma delas é  o kMeans. Nesta página, vamos aprender sobre ele.
 
 Dúvidas, sugestões de análise, contate-nos!
 
