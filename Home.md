@@ -91,7 +91,7 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 [Biologia e Programação: Bioinformática para Iniciantes (Coursera)](https://www.coursera.org/course/bioinformatics)
 
-[ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/)
+[ROSALIND: Problemas de programação com tema de Bioinformática](http://rosalind.info/problems/list-view/). O aprendizado em Bioinformática requer, geralmente, a resolução de problemas computacionais derivados de desafios reais da Biologia Molecular, e esse site oferece uma forma divertida de aprender programação através da resolução de problemas de cunho biológico, inspirado pela página do [Projeto Euler](http://projecteuler.net/), que tenta ensinar matemática da mesma forma, e o [Google Code Jam](https://code.google.com/codejam/), que oferece desafios de programação.
 
 ## Recomendações: Portais de Bioinformática e Blogs de Bioinformatas
 
