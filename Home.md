@@ -45,15 +45,15 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Ciências da Vida
 
-[Ciências Genômicas - Fundamentos e Aplicações (Livro gratuito, em português)](http://moreiralab.net/Livro/)
+[Ciências Genômicas - Fundamentos e Aplicações (Livro gratuito, em português)](http://moreiralab.net/Livro/): escrito por Bioinformatas e cientistas brasileiros, explica os principais tópicos das ciências genômicas que precedem a parte computacional, trazendo também um pouco da história dessa ciência, e abrange tópicos como o sequenciamento de genomas, a montagem de bancos de dados, e as diversas ômicas, como filogenômica, transcrissômica, metagenômica, entre outras.
 
-[Introdução à Biologia: Os Segredos da Vida (MIT)](https://www.edx.org/courses/MITx/7.00x/2013_Spring/about)
+[Introdução à Biologia: Os Segredos da Vida (MIT)](https://www.edx.org/courses/MITx/7.00x/2013_Spring/about): um curso introdutório às ciências biológicas e genômicas, desenvolvido pelo professor Eric Lander, um dos principais líderes do projeto Genoma Humano.
 
-[Introdução à Fisiologia Humana (Coursera)](https://www.coursera.org/course/humanphysio)
+[Introdução à Fisiologia Humana (Coursera)](https://www.coursera.org/learn/physiology): um bom curso básico para aqueles que pretendem aplicar os métodos de bioinformática nas ciências da saúde, que retoma bem os conceitos fundamentadores da fisiologia humana.
 
-[Genética e a Condição Humana: do comportamento até a sua aplicação biotecnológica (Coursera)](https://www.coursera.org/course/genes)
+[Genética e a Condição Humana: do comportamento até a sua aplicação biotecnológica (Coursera)](https://www.coursera.org/learn/genes): explora as aplicações biotecnológica da genética e ciências genômicas, inclusive as implicações para a saúde humana, evolução, medicina e políticas sociais.
 
-[Controle epigenético da expressão gênica](https://www.coursera.org/course/epigenetics)
+[Controle epigenético da expressão gênica (Coursera)](https://www.coursera.org/course/epigenetics): Um tópico pouco tocado nas graduações em ciências da vida, explica os mecanismos de regulação da expressão gênica por completo - talvez um dos melhores cursos do Coursera.
 
 [Introdução à Biologia de Sistemas](https://www.coursera.org/course/sysbio)
 
@@ -95,7 +95,7 @@ A seguir, segue uma série de conteúdos para estudo e aprendizado próprio, tan
 
 ## Recomendações: Portais de Bioinformática e Blogs de Bioinformatas
 
-[BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, e discutir sobre novas tendências.
+[BioStars](https://www.biostars.org/): fórum para tirar dúvidas de bioinformática, biologia computacional e análise de dados biológicos, com uma comunidade ativa que tenta responder as dúvidas desde as mais triviais até as mais complexas. Muito útil para avançar análises travadas, ou colher ideias.
 
 [Casey Bergman (blog)](https://caseybergman.wordpress.com/): Blog do professor Casey Bergman, da _University of Georgia_, um grande participante dos diversos fóruns de Bioinformática, e que com frequência pública com conselhos e reflexões muito interessantes, como [As N melhores razões para cursar pós-graduação em Bioinformática](https://caseybergman.wordpress.com/2012/07/31/top-n-reasons-to-do-a-ph-d-or-post-doc-in-bioinformaticscomputational-biology/)
 
