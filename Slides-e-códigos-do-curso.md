@@ -1,4 +1,4 @@
-Dia 01 - Introdução básica. [Código-fonte](https://puu.sh/AXVrF.R), [slides](https://puu.sh/AXVsk.pptx).
+Dia 01 - Introdução básica. [Código-fonte](https://puu.sh/AXVrF.R), [slides](https://puu.sh/AYWWZ.pdf).
 
 Dia 02 - Expressão diferencial com edgeR. [Código-fonte](https://puu.sh/AYWTs.R), [slides](https://puu.sh/AYWQN.pdf).
 
